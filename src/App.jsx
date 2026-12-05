@@ -13,6 +13,7 @@ import {
   Briefcase,
   UserCheck,
   Globe,
+  Download,
 } from "lucide-react";
 
 function App() {
@@ -117,7 +118,7 @@ function App() {
         </div>
       </section>
 
-      {/* FREELANCE SERVICES (Added Web App Pentesting) */}
+      {/* FREELANCE SERVICES */}
       <section id="services" className="py-20 px-8 bg-[#0d1420]">
         <h2 className="text-center text-gray-500 font-mono tracking-widest text-sm mb-2">
           FREELANCE SERVICES
@@ -193,7 +194,7 @@ function App() {
         </div>
       </section>
 
-      {/* CASE FILES (Restored to match previous screenshot with aligned buttons) */}
+      {/* CASE FILES */}
       <section id="cases" className="py-24 px-8 max-w-6xl mx-auto">
         <h2 className="text-center text-gray-500 font-mono tracking-widest text-sm mb-2">
           PROOF OF WORK
@@ -299,11 +300,47 @@ function App() {
         </div>
       </section>
 
-      {/* WORK EXPERIENCE (Restored to match previous screenshot's full timeline) */}
-      <section
-        id="experience"
-        className="py-24 px-8 max-w-5xl mx-auto bg-[#0d1420]"
-      >
+      {/* NEW SECTION: CLIENT AGREEMENT / DOWNLOADS */}
+      <section id="documents" className="py-20 px-8 bg-[#0d1420]">
+        <div className="max-w-4xl mx-auto text-center">
+          <h2 className="text-gray-500 font-mono tracking-widest text-sm mb-2">
+            TRANSPARENCY & LEGAL
+          </h2>
+          <h3 className="text-3xl font-bold text-white mb-6">
+            Client Onboarding Documents
+          </h3>
+          <p className="text-gray-400 mb-10 max-w-2xl mx-auto">
+            Before any testing begins, we will sign a formal Statement of Work
+            (SOW) and Rules of Engagement (RoE) to ensure complete legal
+            compliance and safety. You can review the standard templates I use
+            below.
+          </p>
+          <div className="flex flex-col sm:flex-row justify-center gap-6">
+            <a
+              href="Penetration_Testing_Agreement.pdf"
+              target="_blank"
+              className="bg-gray-800 hover:bg-gray-700 text-white px-6 py-3 rounded-md font-bold flex items-center justify-center gap-2 transition border border-gray-600"
+            >
+              <FileText size={20} /> View Services Agreement
+            </a>
+            <a
+              href="SOW_Template.pdf"
+              target="_blank"
+              className="bg-gray-800 hover:bg-gray-700 text-white px-6 py-3 rounded-md font-bold flex items-center justify-center gap-2 transition border border-gray-600"
+            >
+              <Download size={20} /> Download SOW Template
+            </a>
+          </div>
+          <p className="text-xs text-gray-600 mt-6 max-w-xl mx-auto">
+            * Note: These are standard templates. For enterprise engagements,
+            please have your legal team review the documents. I am happy to sign
+            a client-provided NDA or agreement.
+          </p>
+        </div>
+      </section>
+
+      {/* WORK EXPERIENCE */}
+      <section id="experience" className="py-24 px-8 max-w-5xl mx-auto">
         <h2 className="text-center text-gray-500 font-mono tracking-widest text-sm mb-2">
           MY CAREER OVERVIEW
         </h2>
@@ -414,8 +451,8 @@ function App() {
         </div>
       </section>
 
-      {/* CONTACT - DUAL PURPOSE */}
-      <section id="contact" className="py-24 px-8 text-center">
+      {/* CONTACT */}
+      <section id="contact" className="py-24 px-8 text-center bg-[#0d1420]">
         <h2 className="text-center text-gray-500 font-mono tracking-widest text-sm mb-2">
           CONTACT
         </h2>
