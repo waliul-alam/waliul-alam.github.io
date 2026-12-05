@@ -4,5 +4,5 @@ import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: '/waliul-cybersecurity-portfolio/', // <-- IMPORTANT: Must match your GitHub repo name exactly
+  base: '/', // <-- IMPORTANT: Must match your GitHub repo name exactly
 })

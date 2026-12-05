@@ -71,7 +71,7 @@ function App() {
           </a>
         </div>
         <a
-          href="/waliul-cybersecurity-portfolio/CV.pdf"
+          href="CV.pdf"
           target="_blank"
           className="bg-cyan-600 hover:bg-cyan-500 text-white px-4 py-2 rounded-md text-sm font-bold transition"
         >
